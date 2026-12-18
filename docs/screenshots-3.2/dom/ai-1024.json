@@ -1,0 +1,40 @@
+{
+  "url": "/ai",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 1024,
+  "innerWidth": 1024,
+  "scrollHeight": 2475,
+  "main": true,
+  "navs": [
+    "主导航",
+    "移动端底部导航"
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "AI 知识引擎"
+    },
+    {
+      "tag": "H2",
+      "text": "结论"
+    },
+    {
+      "tag": "H2",
+      "text": "可用内容（片段 [1]）"
+    },
+    {
+      "tag": "H2",
+      "text": "信息不足之处"
+    },
+    {
+      "tag": "H2",
+      "text": "结论"
+    },
+    {
+      "tag": "H2",
+      "text": "非流式"
+    }
+  ],
+  "buttons": 81,
+  "links": 22
+}

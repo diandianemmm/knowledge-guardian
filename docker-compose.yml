@@ -1,0 +1,52 @@
+# 知识管家 Knowledge Guardian · 容器编排
+# 默认：应用 + SQLite（数据落在命名卷，开箱即用）
+# 可选：`docker compose --profile postgres up -d db` 启动 PostgreSQL（需先按 docs/部署教程.md 切换 Prisma provider）
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: knowledge-guardian
+    restart: unless-stopped
+    ports:
+      - "3100:3100"
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: "file:/app/data/dev.db"
+      STORAGE_DIR: "storage/uploads"
+    volumes:
+      - kg_data:/app/data
+      - kg_uploads:/app/storage/uploads
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3100/login').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+  db:
+    image: postgres:16-alpine
+    container_name: knowledge-guardian-db
+    restart: unless-stopped
+    profiles: ["postgres"]
+    environment:
+      POSTGRES_USER: kg
+      POSTGRES_PASSWORD: kg_password
+      POSTGRES_DB: knowledge_guardian
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kg -d knowledge_guardian"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  kg_data:
+  kg_uploads:
+  pg_data:

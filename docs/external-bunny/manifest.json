@@ -1,0 +1,2102 @@
+[
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "blink",
+    "frames": 3,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-blink-sheet.png",
+    "sheet_size": [
+      1944,
+      460
+    ],
+    "ratio": 0.7522,
+    "frame_bbox_median": [
+      346,
+      452
+    ],
+    "transparent": 0.673,
+    "gutters_clean": true,
+    "body_h_spread": 0.0088,
+    "center_dev": 0.3,
+    "rim_cleaned": 1493
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "float",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-float-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.7435,
+    "frame_bbox_median": [
+      342,
+      433
+    ],
+    "transparent": 0.582,
+    "gutters_clean": true,
+    "body_h_spread": 0.0774,
+    "center_dev": 0.4,
+    "rim_cleaned": 379
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "happy",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-happy-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.7902,
+    "frame_bbox_median": [
+      363,
+      442
+    ],
+    "transparent": 0.565,
+    "gutters_clean": true,
+    "body_h_spread": 0.1239,
+    "center_dev": 0.4,
+    "rim_cleaned": 1
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "sleep",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-sleep-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.775,
+    "frame_bbox_median": [
+      356,
+      449
+    ],
+    "transparent": 0.555,
+    "gutters_clean": true,
+    "body_h_spread": 0.0265,
+    "center_dev": 0.5,
+    "rim_cleaned": 106
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "drag",
+    "frames": 4,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-drag-sheet.png",
+    "sheet_size": [
+      1944,
+      460
+    ],
+    "ratio": 0.7902,
+    "frame_bbox_median": [
+      363,
+      443
+    ],
+    "transparent": 0.562,
+    "gutters_clean": true,
+    "body_h_spread": 0.0531,
+    "center_dev": 0.5,
+    "rim_cleaned": 12
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "wave",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-wave-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.7674,
+    "frame_bbox_median": [
+      353,
+      452
+    ],
+    "transparent": 0.575,
+    "gutters_clean": true,
+    "body_h_spread": 0.0155,
+    "center_dev": 0.4,
+    "rim_cleaned": 4
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "dance",
+    "frames": 16,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-dance-sheet.png",
+    "sheet_size": [
+      1944,
+      1864
+    ],
+    "ratio": 0.7891,
+    "frame_bbox_median": [
+      363,
+      447
+    ],
+    "transparent": 0.568,
+    "gutters_clean": true,
+    "body_h_spread": 0.0531,
+    "center_dev": 0.5,
+    "rim_cleaned": 21
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "shy",
+    "frames": 6,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-shy-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8054,
+    "frame_bbox_median": [
+      370,
+      448
+    ],
+    "transparent": 0.667,
+    "gutters_clean": true,
+    "body_h_spread": 0.0221,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "surprise",
+    "frames": 6,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-surprise-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.7804,
+    "frame_bbox_median": [
+      359,
+      448
+    ],
+    "transparent": 0.672,
+    "gutters_clean": true,
+    "body_h_spread": 0.0265,
+    "center_dev": 0.5,
+    "rim_cleaned": 14
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "special",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-special-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8293,
+    "frame_bbox_median": [
+      381,
+      451
+    ],
+    "transparent": 0.554,
+    "gutters_clean": true,
+    "body_h_spread": 0.0044,
+    "center_dev": 0.4,
+    "rim_cleaned": 16
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "interact",
+    "frames": 16,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-interact-sheet.png",
+    "sheet_size": [
+      1944,
+      1864
+    ],
+    "ratio": 0.7598,
+    "frame_bbox_median": [
+      349,
+      434
+    ],
+    "transparent": 0.588,
+    "gutters_clean": true,
+    "body_h_spread": 0.0796,
+    "center_dev": 0.5,
+    "rim_cleaned": 7
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "thinking",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-thinking-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.7707,
+    "frame_bbox_median": [
+      354,
+      445
+    ],
+    "transparent": 0.566,
+    "gutters_clean": true,
+    "body_h_spread": 0.0133,
+    "center_dev": 0.5,
+    "rim_cleaned": 1
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "sad",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-sad-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.825,
+    "frame_bbox_median": [
+      379,
+      440
+    ],
+    "transparent": 0.539,
+    "gutters_clean": true,
+    "body_h_spread": 0.0575,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "idle",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-idle-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.9022,
+    "frame_bbox_median": [
+      415,
+      450
+    ],
+    "transparent": 0.528,
+    "gutters_clean": true,
+    "body_h_spread": 0.0265,
+    "center_dev": 0.4,
+    "rim_cleaned": 1
+  },
+  {
+    "ok": true,
+    "style": "whale",
+    "action": "excited",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "whale-excited-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8467,
+    "frame_bbox_median": [
+      389,
+      451
+    ],
+    "transparent": 0.535,
+    "gutters_clean": true,
+    "body_h_spread": 0.0354,
+    "center_dev": 0.5,
+    "rim_cleaned": 33
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "blink",
+    "frames": 3,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-blink-sheet.png",
+    "sheet_size": [
+      1944,
+      460
+    ],
+    "ratio": 0.8478,
+    "frame_bbox_median": [
+      390,
+      452
+    ],
+    "transparent": 0.574,
+    "gutters_clean": true,
+    "body_h_spread": 0.0066,
+    "center_dev": 0.3,
+    "rim_cleaned": 1458
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "float",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-float-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.9054,
+    "frame_bbox_median": [
+      416,
+      438
+    ],
+    "transparent": 0.466,
+    "gutters_clean": true,
+    "body_h_spread": 0.0885,
+    "center_dev": 0.5,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "happy",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-happy-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8467,
+    "frame_bbox_median": [
+      389,
+      442
+    ],
+    "transparent": 0.453,
+    "gutters_clean": true,
+    "body_h_spread": 0.0575,
+    "center_dev": 0.5,
+    "rim_cleaned": 1706
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "sleep",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-sleep-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8457,
+    "frame_bbox_median": [
+      389,
+      437
+    ],
+    "transparent": 0.465,
+    "gutters_clean": true,
+    "body_h_spread": 0.0642,
+    "center_dev": 0.5,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "drag",
+    "frames": 4,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-drag-sheet.png",
+    "sheet_size": [
+      1944,
+      460
+    ],
+    "ratio": 0.8902,
+    "frame_bbox_median": [
+      409,
+      450
+    ],
+    "transparent": 0.434,
+    "gutters_clean": true,
+    "body_h_spread": 0.0398,
+    "center_dev": 0.5,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "wave",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-wave-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8554,
+    "frame_bbox_median": [
+      393,
+      452
+    ],
+    "transparent": 0.447,
+    "gutters_clean": true,
+    "body_h_spread": 0.0133,
+    "center_dev": 0.4,
+    "rim_cleaned": 30
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "dance",
+    "frames": 16,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-dance-sheet.png",
+    "sheet_size": [
+      1944,
+      1864
+    ],
+    "ratio": 0.8707,
+    "frame_bbox_median": [
+      400,
+      447
+    ],
+    "transparent": 0.455,
+    "gutters_clean": true,
+    "body_h_spread": 0.0708,
+    "center_dev": 0.5,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "shy",
+    "frames": 6,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-shy-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8717,
+    "frame_bbox_median": [
+      401,
+      452
+    ],
+    "transparent": 0.559,
+    "gutters_clean": true,
+    "body_h_spread": 0.0088,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "surprise",
+    "frames": 6,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-surprise-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8261,
+    "frame_bbox_median": [
+      380,
+      452
+    ],
+    "transparent": 0.597,
+    "gutters_clean": true,
+    "body_h_spread": 0.042,
+    "center_dev": 0.5,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "special",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-special-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8511,
+    "frame_bbox_median": [
+      391,
+      447
+    ],
+    "transparent": 0.451,
+    "gutters_clean": true,
+    "body_h_spread": 0.042,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "interact",
+    "frames": 16,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-interact-sheet.png",
+    "sheet_size": [
+      1944,
+      1864
+    ],
+    "ratio": 0.8467,
+    "frame_bbox_median": [
+      389,
+      449
+    ],
+    "transparent": 0.446,
+    "gutters_clean": true,
+    "body_h_spread": 0.0686,
+    "center_dev": 0.5,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "thinking",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-thinking-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.7815,
+    "frame_bbox_median": [
+      359,
+      429
+    ],
+    "transparent": 0.51,
+    "gutters_clean": true,
+    "body_h_spread": 0.0199,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "sad",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-sad-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.7804,
+    "frame_bbox_median": [
+      359,
+      449
+    ],
+    "transparent": 0.479,
+    "gutters_clean": true,
+    "body_h_spread": 0.0199,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "idle",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-idle-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8022,
+    "frame_bbox_median": [
+      369,
+      452
+    ],
+    "transparent": 0.474,
+    "gutters_clean": true,
+    "body_h_spread": 0.0111,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "autumn",
+    "action": "excited",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "autumn-excited-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8283,
+    "frame_bbox_median": [
+      381,
+      444
+    ],
+    "transparent": 0.467,
+    "gutters_clean": true,
+    "body_h_spread": 0.0376,
+    "center_dev": 0.5,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "blink",
+    "frames": 3,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-blink-sheet.png",
+    "sheet_size": [
+      1944,
+      460
+    ],
+    "ratio": 0.8239,
+    "frame_bbox_median": [
+      379,
+      452
+    ],
+    "transparent": 0.613,
+    "gutters_clean": true,
+    "body_h_spread": 0.0022,
+    "center_dev": 0.5,
+    "rim_cleaned": 32
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "float",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-float-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8239,
+    "frame_bbox_median": [
+      379,
+      440
+    ],
+    "transparent": 0.516,
+    "gutters_clean": true,
+    "body_h_spread": 0.042,
+    "center_dev": 0.5,
+    "rim_cleaned": 47
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "happy",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-happy-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.85,
+    "frame_bbox_median": [
+      391,
+      446
+    ],
+    "transparent": 0.5,
+    "gutters_clean": true,
+    "body_h_spread": 0.0686,
+    "center_dev": 0.4,
+    "rim_cleaned": 14
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "sleep",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-sleep-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8293,
+    "frame_bbox_median": [
+      381,
+      450
+    ],
+    "transparent": 0.499,
+    "gutters_clean": true,
+    "body_h_spread": 0.0376,
+    "center_dev": 0.5,
+    "rim_cleaned": 4
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "drag",
+    "frames": 4,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-drag-sheet.png",
+    "sheet_size": [
+      1944,
+      460
+    ],
+    "ratio": 0.9587,
+    "frame_bbox_median": [
+      441,
+      447
+    ],
+    "transparent": 0.471,
+    "gutters_clean": true,
+    "body_h_spread": 0.0243,
+    "center_dev": 0.4,
+    "rim_cleaned": 14
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "wave",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-wave-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.7739,
+    "frame_bbox_median": [
+      356,
+      436
+    ],
+    "transparent": 0.494,
+    "gutters_clean": true,
+    "body_h_spread": 0.0686,
+    "center_dev": 0.3,
+    "rim_cleaned": 539
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "dance",
+    "frames": 16,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-dance-sheet.png",
+    "sheet_size": [
+      1944,
+      1864
+    ],
+    "ratio": 0.788,
+    "frame_bbox_median": [
+      362,
+      432
+    ],
+    "transparent": 0.54,
+    "gutters_clean": true,
+    "body_h_spread": 0.0708,
+    "center_dev": 0.5,
+    "rim_cleaned": 15
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "shy",
+    "frames": 6,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-shy-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8837,
+    "frame_bbox_median": [
+      406,
+      452
+    ],
+    "transparent": 0.593,
+    "gutters_clean": true,
+    "body_h_spread": 0.0133,
+    "center_dev": 0.3,
+    "rim_cleaned": 11
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "surprise",
+    "frames": 6,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-surprise-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.825,
+    "frame_bbox_median": [
+      379,
+      451
+    ],
+    "transparent": 0.617,
+    "gutters_clean": true,
+    "body_h_spread": 0.0487,
+    "center_dev": 0.4,
+    "rim_cleaned": 11
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "special",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-special-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8087,
+    "frame_bbox_median": [
+      372,
+      452
+    ],
+    "transparent": 0.491,
+    "gutters_clean": true,
+    "body_h_spread": 0.0044,
+    "center_dev": 0.4,
+    "rim_cleaned": 11
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "interact",
+    "frames": 16,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-interact-sheet.png",
+    "sheet_size": [
+      1944,
+      1864
+    ],
+    "ratio": 0.8435,
+    "frame_bbox_median": [
+      388,
+      451
+    ],
+    "transparent": 0.481,
+    "gutters_clean": true,
+    "body_h_spread": 0.042,
+    "center_dev": 0.5,
+    "rim_cleaned": 42
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "thinking",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-thinking-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.7772,
+    "frame_bbox_median": [
+      357,
+      428
+    ],
+    "transparent": 0.544,
+    "gutters_clean": true,
+    "body_h_spread": 0.0265,
+    "center_dev": 0.4,
+    "rim_cleaned": 10
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "sad",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-sad-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8011,
+    "frame_bbox_median": [
+      368,
+      452
+    ],
+    "transparent": 0.508,
+    "gutters_clean": true,
+    "body_h_spread": 0.0155,
+    "center_dev": 0.3,
+    "rim_cleaned": 1
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "idle",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-idle-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8261,
+    "frame_bbox_median": [
+      380,
+      452
+    ],
+    "transparent": 0.498,
+    "gutters_clean": true,
+    "body_h_spread": 0.0066,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "dragon",
+    "action": "excited",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "dragon-excited-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8359,
+    "frame_bbox_median": [
+      384,
+      447
+    ],
+    "transparent": 0.489,
+    "gutters_clean": true,
+    "body_h_spread": 0.0332,
+    "center_dev": 0.4,
+    "rim_cleaned": 9
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "blink",
+    "frames": 3,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-blink-sheet.png",
+    "sheet_size": [
+      1944,
+      460
+    ],
+    "ratio": 0.8565,
+    "frame_bbox_median": [
+      394,
+      456
+    ],
+    "transparent": 0.589,
+    "gutters_clean": true,
+    "body_h_spread": 0.0044,
+    "center_dev": 0.5,
+    "rim_cleaned": 902
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "float",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-float-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8707,
+    "frame_bbox_median": [
+      400,
+      444
+    ],
+    "transparent": 0.474,
+    "gutters_clean": true,
+    "body_h_spread": 0.0487,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "happy",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-happy-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.9011,
+    "frame_bbox_median": [
+      414,
+      422
+    ],
+    "transparent": 0.494,
+    "gutters_clean": true,
+    "body_h_spread": 0.1217,
+    "center_dev": 0.5,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "sleep",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-sleep-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8663,
+    "frame_bbox_median": [
+      398,
+      442
+    ],
+    "transparent": 0.461,
+    "gutters_clean": true,
+    "body_h_spread": 0.0465,
+    "center_dev": 0.4,
+    "rim_cleaned": 105
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "drag",
+    "frames": 4,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-drag-sheet.png",
+    "sheet_size": [
+      1944,
+      460
+    ],
+    "ratio": 0.9457,
+    "frame_bbox_median": [
+      435,
+      444
+    ],
+    "transparent": 0.444,
+    "gutters_clean": true,
+    "body_h_spread": 0.0885,
+    "center_dev": 0.5,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "wave",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-wave-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8478,
+    "frame_bbox_median": [
+      390,
+      452
+    ],
+    "transparent": 0.469,
+    "gutters_clean": true,
+    "body_h_spread": 0.0774,
+    "center_dev": 0.4,
+    "rim_cleaned": 15
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "dance",
+    "frames": 16,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-dance-sheet.png",
+    "sheet_size": [
+      1944,
+      1864
+    ],
+    "ratio": 0.85,
+    "frame_bbox_median": [
+      391,
+      434
+    ],
+    "transparent": 0.506,
+    "gutters_clean": true,
+    "body_h_spread": 0.0774,
+    "center_dev": 0.5,
+    "rim_cleaned": 8
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "shy",
+    "frames": 6,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-shy-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8239,
+    "frame_bbox_median": [
+      379,
+      452
+    ],
+    "transparent": 0.6,
+    "gutters_clean": true,
+    "body_h_spread": 0.0199,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "surprise",
+    "frames": 6,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-surprise-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.9011,
+    "frame_bbox_median": [
+      414,
+      452
+    ],
+    "transparent": 0.573,
+    "gutters_clean": true,
+    "body_h_spread": 0.0243,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "special",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-special-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8283,
+    "frame_bbox_median": [
+      381,
+      451
+    ],
+    "transparent": 0.469,
+    "gutters_clean": true,
+    "body_h_spread": 0.0177,
+    "center_dev": 0.5,
+    "rim_cleaned": 5370
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "interact",
+    "frames": 16,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-interact-sheet.png",
+    "sheet_size": [
+      1944,
+      1864
+    ],
+    "ratio": 0.8272,
+    "frame_bbox_median": [
+      380,
+      444
+    ],
+    "transparent": 0.474,
+    "gutters_clean": true,
+    "body_h_spread": 0.0531,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "thinking",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-thinking-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8304,
+    "frame_bbox_median": [
+      382,
+      452
+    ],
+    "transparent": 0.46,
+    "gutters_clean": true,
+    "body_h_spread": 0.0553,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "sad",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-sad-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8511,
+    "frame_bbox_median": [
+      391,
+      445
+    ],
+    "transparent": 0.453,
+    "gutters_clean": true,
+    "body_h_spread": 0.0354,
+    "center_dev": 0.5,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "idle",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-idle-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8359,
+    "frame_bbox_median": [
+      384,
+      452
+    ],
+    "transparent": 0.464,
+    "gutters_clean": true,
+    "body_h_spread": 0.0111,
+    "center_dev": 0.3,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "fan",
+    "action": "excited",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "fan-excited-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8587,
+    "frame_bbox_median": [
+      395,
+      435
+    ],
+    "transparent": 0.479,
+    "gutters_clean": true,
+    "body_h_spread": 0.1128,
+    "center_dev": 0.5,
+    "rim_cleaned": 0
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "blink",
+    "frames": 3,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-blink-sheet.png",
+    "sheet_size": [
+      1944,
+      460
+    ],
+    "ratio": 0.837,
+    "frame_bbox_median": [
+      385,
+      452
+    ],
+    "transparent": 0.593,
+    "gutters_clean": true,
+    "body_h_spread": 0.0044,
+    "center_dev": 0.4,
+    "rim_cleaned": 1030
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "float",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-float-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.9065,
+    "frame_bbox_median": [
+      417,
+      447
+    ],
+    "transparent": 0.452,
+    "gutters_clean": true,
+    "body_h_spread": 0.0221,
+    "center_dev": 0.5,
+    "rim_cleaned": 18
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "happy",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-happy-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.9054,
+    "frame_bbox_median": [
+      416,
+      432
+    ],
+    "transparent": 0.473,
+    "gutters_clean": true,
+    "body_h_spread": 0.1283,
+    "center_dev": 0.5,
+    "rim_cleaned": 5
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "sleep",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-sleep-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8772,
+    "frame_bbox_median": [
+      403,
+      452
+    ],
+    "transparent": 0.407,
+    "gutters_clean": true,
+    "body_h_spread": 0.031,
+    "center_dev": 0.3,
+    "rim_cleaned": 1169
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "drag",
+    "frames": 4,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-drag-sheet.png",
+    "sheet_size": [
+      1944,
+      460
+    ],
+    "ratio": 0.9163,
+    "frame_bbox_median": [
+      421,
+      452
+    ],
+    "transparent": 0.433,
+    "gutters_clean": true,
+    "body_h_spread": 0.0133,
+    "center_dev": 0.4,
+    "rim_cleaned": 14
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "wave",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-wave-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8696,
+    "frame_bbox_median": [
+      400,
+      450
+    ],
+    "transparent": 0.461,
+    "gutters_clean": true,
+    "body_h_spread": 0.0199,
+    "center_dev": 0.4,
+    "rim_cleaned": 6
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "dance",
+    "frames": 16,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-dance-sheet.png",
+    "sheet_size": [
+      1944,
+      1864
+    ],
+    "ratio": 0.8467,
+    "frame_bbox_median": [
+      389,
+      437
+    ],
+    "transparent": 0.492,
+    "gutters_clean": true,
+    "body_h_spread": 0.0487,
+    "center_dev": 0.5,
+    "rim_cleaned": 13
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "shy",
+    "frames": 6,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-shy-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8946,
+    "frame_bbox_median": [
+      411,
+      449
+    ],
+    "transparent": 0.578,
+    "gutters_clean": true,
+    "body_h_spread": 0.0221,
+    "center_dev": 0.4,
+    "rim_cleaned": 9
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "surprise",
+    "frames": 6,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-surprise-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.863,
+    "frame_bbox_median": [
+      397,
+      452
+    ],
+    "transparent": 0.594,
+    "gutters_clean": true,
+    "body_h_spread": 0.0088,
+    "center_dev": 0.4,
+    "rim_cleaned": 6
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "special",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-special-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8554,
+    "frame_bbox_median": [
+      393,
+      435
+    ],
+    "transparent": 0.483,
+    "gutters_clean": true,
+    "body_h_spread": 0.0044,
+    "center_dev": 0.5,
+    "rim_cleaned": 18
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "interact",
+    "frames": 16,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-interact-sheet.png",
+    "sheet_size": [
+      1944,
+      1864
+    ],
+    "ratio": 0.913,
+    "frame_bbox_median": [
+      420,
+      450
+    ],
+    "transparent": 0.436,
+    "gutters_clean": true,
+    "body_h_spread": 0.0177,
+    "center_dev": 0.5,
+    "rim_cleaned": 12
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "thinking",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-thinking-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.863,
+    "frame_bbox_median": [
+      397,
+      447
+    ],
+    "transparent": 0.464,
+    "gutters_clean": true,
+    "body_h_spread": 0.0155,
+    "center_dev": 0.5,
+    "rim_cleaned": 4
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "sad",
+    "frames": 8,
+    "loop": false,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-sad-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8196,
+    "frame_bbox_median": [
+      377,
+      448
+    ],
+    "transparent": 0.485,
+    "gutters_clean": true,
+    "body_h_spread": 0.0354,
+    "center_dev": 0.5,
+    "rim_cleaned": 7
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "idle",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-idle-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8609,
+    "frame_bbox_median": [
+      396,
+      452
+    ],
+    "transparent": 0.468,
+    "gutters_clean": true,
+    "body_h_spread": 0.0088,
+    "center_dev": 0.5,
+    "rim_cleaned": 7
+  },
+  {
+    "ok": true,
+    "style": "moon",
+    "action": "excited",
+    "frames": 8,
+    "loop": true,
+    "fps": 8.33,
+    "canvas": [
+      480,
+      460
+    ],
+    "cols": 4,
+    "sheet": "moon-excited-sheet.png",
+    "sheet_size": [
+      1944,
+      928
+    ],
+    "ratio": 0.8696,
+    "frame_bbox_median": [
+      400,
+      441
+    ],
+    "transparent": 0.482,
+    "gutters_clean": true,
+    "body_h_spread": 0.0708,
+    "center_dev": 0.4,
+    "rim_cleaned": 0
+  }
+]

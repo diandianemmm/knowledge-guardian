@@ -1,0 +1,49 @@
+{
+  "url": "/settings",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 390,
+  "innerWidth": 390,
+  "scrollHeight": 2804,
+  "main": true,
+  "navs": [
+    "主导航",
+    "设置分区导航",
+    "移动端底部导航"
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "设置"
+    },
+    {
+      "tag": "H2",
+      "text": "个人资料"
+    },
+    {
+      "tag": "H2",
+      "text": "修改密码"
+    },
+    {
+      "tag": "H2",
+      "text": "外观与偏好"
+    },
+    {
+      "tag": "H2",
+      "text": "Bunny 桌宠"
+    },
+    {
+      "tag": "H2",
+      "text": "数据导入与导出"
+    },
+    {
+      "tag": "H2",
+      "text": "备份与恢复"
+    },
+    {
+      "tag": "H2",
+      "text": "危险区"
+    }
+  ],
+  "buttons": 28,
+  "links": 30
+}

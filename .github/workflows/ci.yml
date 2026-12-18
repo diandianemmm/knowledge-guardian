@@ -1,0 +1,98 @@
+# 知识管家 · CI（3.2 P10.5 生产化）
+#
+# 两个 job：
+# - static：类型检查 + 静态检查 + 单元测试（vitest，含覆盖率），不需要浏览器
+# - e2e：构建后用真实实例跑 smoke 与四个核心 verify（需要 Chrome，由 Playwright 安装）
+#
+# 说明：CI 只做「可自动判定的回归」，AI/Embedding 相关的 mock 取证脚本（verify-p10-evidence、
+# verify-ai-enrich）需要本地 mock 服务与私有地址放行，留在本地流程，不在 CI 伪造通过。
+
+name: ci
+
+on:
+  push:
+    branches: [main, "release/**"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static:
+    name: 静态检查与单元测试
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Prisma 客户端生成
+        run: npx prisma generate
+      - name: 类型检查
+        run: npx tsc --noEmit
+      - name: ESLint
+        run: npm run lint
+      - name: 单元测试与覆盖率
+        run: npm run test:coverage
+      - name: 上传覆盖率报告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage
+          path: coverage/
+          if-no-files-found: ignore
+
+  e2e:
+    name: 构建与核心回归
+    runs-on: ubuntu-latest
+    needs: static
+    env:
+      ALLOW_RATE_LIMIT_BYPASS: "true"
+      SESSION_SECRET: ci-session-secret-not-for-production
+      CSRF_MODE: enforce
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: 准备数据库与示例数据
+        run: |
+          npx prisma generate
+          npm run db:migrate
+          node scripts/seed.mjs
+      - name: 构建
+        run: npm run build
+      - name: 安装 Chrome（供 playwright-core 使用）
+        run: npx playwright install --with-deps chrome
+      - name: 启动服务
+        run: |
+          npm run start -- -p 3100 > /tmp/kg.log 2>&1 &
+          for i in $(seq 1 90); do
+            if curl -sf -o /dev/null http://127.0.0.1:3100/login; then echo ready; exit 0; fi
+            sleep 1
+          done
+          echo "服务启动超时"; tail -40 /tmp/kg.log; exit 1
+      - name: smoke
+        run: npm run test:smoke
+      - name: verify-secondary-pages
+        run: node scripts/verify-secondary-pages.mjs
+      - name: verify-graph-memory
+        run: npm run verify-graph-memory
+      - name: verify-knowledge-reader
+        run: npm run verify-knowledge-reader
+      - name: verify-scale（300 节点档快速检查）
+        run: node scripts/verify-scale.mjs http://127.0.0.1:3100
+        continue-on-error: true
+      - name: 失败时上传服务日志
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: server-log
+          path: /tmp/kg.log
+          if-no-files-found: ignore

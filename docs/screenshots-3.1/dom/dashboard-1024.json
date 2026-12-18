@@ -1,0 +1,52 @@
+{
+  "url": "/dashboard",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 1024,
+  "innerWidth": 1024,
+  "scrollHeight": 2056,
+  "main": true,
+  "navs": [
+    "主导航",
+    "移动端底部导航"
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "欢迎回来，演示账户"
+    },
+    {
+      "tag": "H2",
+      "text": "知识增长"
+    },
+    {
+      "tag": "H2",
+      "text": "AI 工作状态"
+    },
+    {
+      "tag": "H2",
+      "text": "最近访问"
+    },
+    {
+      "tag": "H2",
+      "text": "智能推荐"
+    },
+    {
+      "tag": "H3",
+      "text": "待确认记忆"
+    },
+    {
+      "tag": "H3",
+      "text": "检索索引"
+    },
+    {
+      "tag": "H3",
+      "text": "最近活动"
+    },
+    {
+      "tag": "H3",
+      "text": "快捷入口"
+    }
+  ],
+  "buttons": 10,
+  "links": 52
+}

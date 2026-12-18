@@ -1,0 +1,551 @@
+// 知识管家 Knowledge Guardian · 数据模型
+// 开发默认 SQLite（零依赖本地启动）；PostgreSQL 迁移路径见 README「数据库」章节。
+// 说明：SQLite 不支持 enum，全部状态/类型字段使用 String + 应用层校验，便于切换到 PG 时无需改代码。
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ---------------------------------------------------------------- 账户与会话
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  avatarColor  String   @default("#55C8FF")
+  bio          String   @default("")
+  role         String   @default("user")
+  // P10.2 账户完整性：邮箱验证（一次性令牌只存 hash）、找回密码令牌、可选 TOTP 2FA
+  emailVerifiedAt    DateTime?
+  emailTokenHash     String    @default("")
+  emailTokenExpires  DateTime?
+  passwordTokenHash  String    @default("")
+  passwordTokenExpires DateTime?
+  totpSecret         String    @default("")
+  totpEnabled        Boolean   @default(false)
+  totpRecoveryCodes  String    @default("[]")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  sessions     Session[]
+  knowledge    Knowledge[]
+  versions     KnowledgeVersion[]
+  links        Link[]
+  memories     Memory[]
+  categories   KnowledgeCategory[]
+  tags         Tag[]
+  providers    AIProvider[]
+  models       AIModel[]
+  conversations AIConversation[]
+  messages     AIMessage[]
+  usages       AIUsage[]
+  files        FileAsset[]
+  auditLogs    AuditLog[]
+  settings     UserSetting?
+  relations    KnowledgeRelation[]
+  memoryUsages MemoryUsage[]
+  chunks       KnowledgeChunk[]
+  indexTasks   IndexingTask[]
+  searchQueries SearchQuery[]
+  backups      Backup[]
+  notifications Notification[]
+
+  @@index([createdAt])
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  tokenHash String   @unique
+  userId    String
+  userAgent String   @default("")
+  ip        String   @default("")
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  // 两步登录（TOTP）的中间会话：密码已通过、尚未完成二次校验前不授予正式会话
+  twoFactorPending Boolean @default(false)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model UserSetting {
+  id             String   @id @default(cuid())
+  userId         String   @unique
+  theme          String   @default("dark")
+  accent         String   @default("ice")
+  density        String   @default("comfortable")
+  bunnyEnabled   Boolean  @default(true)
+  bunnyPosition  String   @default("")
+  bunnyPaused    Boolean  @default(false)
+  aiReadScope    String   @default("all") // all | favorites | selected
+  defaultModelId String   @default("")
+  // 桌宠能量与情绪窗口：跨设备一致（本机 localStorage 只做缓存与离线兜底）
+  petEnergy      Float?
+  petEnergyAt    DateTime?
+  petSadUntil    DateTime?
+  updatedAt      DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// ---------------------------------------------------------------- 分类与标签
+
+model KnowledgeCategory {
+  id        String   @id @default(cuid())
+  userId    String
+  name      String
+  color     String   @default("#55C8FF")
+  icon      String   @default("folder")
+  parentId  String?
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+
+  user     User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+  parent   KnowledgeCategory?   @relation("CategoryTree", fields: [parentId], references: [id], onDelete: SetNull)
+  children KnowledgeCategory[]  @relation("CategoryTree")
+  knowledge Knowledge[]
+  links     Link[]
+  memories  Memory[]
+
+  @@unique([userId, name, parentId])
+  @@index([userId])
+}
+
+model Tag {
+  id        String   @id @default(cuid())
+  userId    String
+  name      String
+  color     String   @default("#9B8CFF")
+  createdAt DateTime @default(now())
+
+  user      User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  knowledge KnowledgeTag[]
+
+  @@unique([userId, name])
+  @@index([userId])
+}
+
+// ---------------------------------------------------------------- 知识资产
+
+model Knowledge {
+  id         String    @id @default(cuid())
+  userId     String
+  title      String
+  type       String    @default("note") // text|markdown|link|pdf|image|office|note|excerpt|custom
+  customType String    @default("")
+  content    String    @default("")
+  summary    String    @default("")
+  source     String    @default("")
+  sourceUrl  String    @default("")
+  categoryId String?
+  isFavorite Boolean   @default(false)
+  isArchived Boolean   @default(false)
+  deletedAt  DateTime?
+  wordCount  Int       @default(0)
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+
+  user     User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  category KnowledgeCategory? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  tags     KnowledgeTag[]
+  versions KnowledgeVersion[]
+  files    FileAsset[]
+  chunks   KnowledgeChunk[]
+
+  @@index([userId, updatedAt])
+  @@index([userId, type])
+  @@index([userId, deletedAt])
+  @@index([categoryId])
+}
+
+model KnowledgeVersion {
+  id          String   @id @default(cuid())
+  knowledgeId String
+  userId      String
+  version     Int
+  title       String
+  content     String
+  changeNote  String   @default("")
+  createdAt   DateTime @default(now())
+
+  knowledge Knowledge @relation(fields: [knowledgeId], references: [id], onDelete: Cascade)
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([knowledgeId, version])
+  @@index([knowledgeId])
+}
+
+model KnowledgeTag {
+  knowledgeId String
+  tagId       String
+
+  knowledge Knowledge @relation(fields: [knowledgeId], references: [id], onDelete: Cascade)
+  tag       Tag       @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([knowledgeId, tagId])
+  @@index([tagId])
+  @@index([knowledgeId])
+}
+
+model KnowledgeRelation {
+  id           String   @id @default(cuid())
+  userId       String
+  sourceType   String   @default("knowledge") // knowledge | memory
+  sourceId     String
+  targetType   String   @default("knowledge")
+  targetId     String
+  relationType String   @default("related") // related|derived_from|contrast|reference
+note         String   @default("")
+  origin       String   @default("manual") // manual | ai | extract
+  status       String   @default("confirmed") // confirmed | pending | rejected
+  confidence   Int      @default(100)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, sourceType, sourceId, targetType, targetId, relationType])
+  @@index([userId, status])
+  @@index([userId, sourceId])
+  @@index([userId, targetId])
+}
+
+model Link {
+  id           String   @id @default(cuid())
+  userId       String
+  url          String
+  urlHash      String
+  title        String
+  description  String   @default("")
+  domain       String   @default("")
+  previewImage String   @default("")
+  note         String   @default("")
+  categoryId   String?
+  isFavorite   Boolean  @default(false)
+  isArchived   Boolean  @default(false)
+  fetchStatus  String   @default("pending") // pending|success|failed|manual
+  fetchError   String   @default("")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  user     User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  category KnowledgeCategory? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+
+  @@unique([userId, urlHash])
+  @@index([userId, createdAt])
+}
+
+model Memory {
+  id            String   @id @default(cuid())
+  userId        String
+  title         String
+  content       String
+  categoryId    String?
+  importance    Int      @default(3)
+  status        String   @default("active") // pending|active|archived|rejected
+  origin        String   @default("manual") // manual | distilled | ai_assisted
+  confirmedByUser Boolean @default(true)
+  confidence    Int      @default(70) // 0-100，AI 候选为模型自评，未经核验
+  lastVerifiedAt DateTime?
+  usageCount    Int      @default(0)
+  sourceType    String   @default("")
+  sourceId      String   @default("")
+  source        String   @default("")
+  mergedIntoId  String?
+  archivedAt    DateTime?
+  archiveReason String   @default("")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  user     User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  category KnowledgeCategory? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  usages   MemoryUsage[]
+
+  @@index([userId, updatedAt])
+  @@index([userId, status])
+  @@index([userId, confirmedByUser])
+  @@index([userId, status, archivedAt])
+}
+
+model MemoryUsage {
+  id             String   @id @default(cuid())
+  userId         String
+  memoryId       String
+  conversationId String?
+  query          String   @default("")
+  createdAt      DateTime @default(now())
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  memory Memory @relation(fields: [memoryId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([memoryId])
+}
+
+// ---------------------------------------------------------------- AI
+
+model AIProvider {
+  id        String   @id @default(cuid())
+  userId    String
+  name      String
+  baseUrl   String
+  apiKeyEnc String
+  apiKeyTail String  @default("")
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user   User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  models AIModel[]
+
+  @@index([userId])
+}
+
+model AIModel {
+  id            String    @id @default(cuid())
+  userId        String
+  providerId    String?
+  name          String
+  service       String    @default("openai-compatible")
+  modelId       String
+  purpose       String    @default("通用问答")
+  isDefault     Boolean   @default(false)
+  status        String    @default("unverified") // unverified|connected|failed
+  lastError     String    @default("")
+  lastCheckedAt DateTime?
+  temperature   Float     @default(0.3)
+  maxTokens     Int       @default(1200)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  user          User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  provider      AIProvider?      @relation(fields: [providerId], references: [id], onDelete: SetNull)
+  conversations AIConversation[]
+  usages        AIUsage[]
+
+  @@index([userId])
+  @@index([providerId])
+}
+
+model AIConversation {
+  id        String   @id @default(cuid())
+  userId    String
+  modelId   String?
+  title     String   @default("新的知识问答")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user     User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  model    AIModel?    @relation(fields: [modelId], references: [id], onDelete: SetNull)
+  messages AIMessage[]
+
+  @@index([userId, updatedAt])
+}
+
+model AIMessage {
+  id             String   @id @default(cuid())
+  conversationId String
+  userId         String
+  role           String   // user | assistant | system
+  content        String
+  citations      String   @default("[]")
+  createdAt      DateTime @default(now())
+
+  conversation AIConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  user         User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId, createdAt])
+}
+
+model AIUsage {
+  id               String   @id @default(cuid())
+  userId           String
+  modelId          String?
+  operation        String // chat | summary | keywords | tags | test
+  promptTokens     Int      @default(0)
+  completionTokens Int      @default(0)
+  latencyMs        Int      @default(0)
+  success          Boolean  @default(true)
+  error            String   @default("")
+  createdAt        DateTime @default(now())
+
+  user  User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  model AIModel? @relation(fields: [modelId], references: [id], onDelete: SetNull)
+
+  @@index([userId, createdAt])
+}
+
+// ---------------------------------------------------------------- 文件与审计
+
+model FileAsset {
+  id          String   @id @default(cuid())
+  userId      String
+  knowledgeId String?
+  filename    String
+  mimeType    String
+  size        Int
+  storageKey  String   @unique
+  extractStatus String @default("none") // none|done|failed|skipped
+  extractedKnowledgeId String?
+  extractError String   @default("")
+  extractedAt  DateTime?
+  createdAt   DateTime @default(now())
+
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  knowledge Knowledge? @relation(fields: [knowledgeId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  userId     String
+  action     String   // auth.login | knowledge.create | ...
+  objectType String   @default("")
+  objectId   String   @default("")
+  result     String   @default("success") // success | failure
+  summary    String   @default("")
+  ip         String   @default("")
+  userAgent  String   @default("")
+  createdAt  DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([userId, action])
+}
+
+// ---------------------------------------------------------------- 检索与索引（3.0）
+
+model KnowledgeChunk {
+  id          String   @id @default(cuid())
+  userId      String
+  knowledgeId String
+  idx         Int
+  heading     String   @default("")
+  text        String
+  chars       Int      @default(0)
+  createdAt   DateTime @default(now())
+
+  user       User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  knowledge  Knowledge       @relation(fields: [knowledgeId], references: [id], onDelete: Cascade)
+  embedding  ChunkEmbedding?
+
+  @@unique([knowledgeId, idx])
+  @@index([userId, knowledgeId])
+}
+
+model ChunkEmbedding {
+  chunkId   String   @id
+  model     String
+  dim       Int
+  vector    Bytes
+  createdAt DateTime @default(now())
+  // 写入时的提供方指纹（kind:model:dim）；与当前提供方不一致即视为 stale
+  indexVersion String @default("")
+  updatedAt    DateTime @updatedAt
+
+  chunk KnowledgeChunk @relation(fields: [chunkId], references: [id], onDelete: Cascade)
+
+  @@index([model])
+  @@index([indexVersion])
+}
+
+model IndexingTask {
+  id          String   @id @default(cuid())
+  userId      String
+  knowledgeId String?
+  action      String   @default("index") // index | rebuild | clear
+  status      String   @default("done") // done | failed
+  total       Int      @default(0)
+  done        Int      @default(0)
+  embedded    Int      @default(0)
+  model       String   @default("")
+  error       String   @default("")
+  createdAt   DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([userId, status])
+}
+
+model SearchQuery {
+  id          String   @id @default(cuid())
+  userId      String
+  query       String
+  mode        String   @default("hybrid") // hybrid | keyword | vector
+  filters     String   @default("{}")
+  resultCount Int      @default(0)
+  createdAt   DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([userId, query])
+}
+
+model RateLimitBucket {
+  key     String   @id
+  count   Int      @default(1)
+  resetAt DateTime
+
+  @@index([resetAt])
+}
+
+model Backup {
+  id        String   @id @default(cuid())
+  userId    String
+  filename  String
+  size      Int
+  sha256    String
+  counts    String   @default("{}")
+  status    String   @default("ready") // ready | missing | failed
+  note      String   @default("")
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+/// 通知中心（3.2 P10.6）：用户可见的结果指针，不复制审计明细
+model Notification {
+  id        String    @id @default(cuid())
+  userId    String
+  kind      String    @default("system") // system | ai | security | data
+  title     String
+  body      String    @default("")
+  href      String    @default("")
+  readAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, readAt])
+  @@index([userId, createdAt])
+}
+
+/// 账号注销后的最小留存记录（不关联 User，注销后仍保留）
+model AccountDeletion {
+  id             String   @id @default(cuid())
+  emailHash      String
+  emailMasked    String
+  knowledgeCount Int      @default(0)
+  linkCount      Int      @default(0)
+  memoryCount    Int      @default(0)
+  fileCount      Int      @default(0)
+  modelCount     Int      @default(0)
+  reason         String   @default("")
+  createdAt      DateTime @default(now())
+
+  @@index([createdAt])
+}

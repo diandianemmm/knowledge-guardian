@@ -1,0 +1,28 @@
+{
+  "url": "/ai",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 390,
+  "innerWidth": 390,
+  "scrollHeight": 1208,
+  "main": true,
+  "navs": [
+    "主导航",
+    "移动端底部导航"
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "AI 知识引擎"
+    },
+    {
+      "tag": "H2",
+      "text": "结论"
+    },
+    {
+      "tag": "H2",
+      "text": "非流式"
+    }
+  ],
+  "buttons": 65,
+  "links": 22
+}

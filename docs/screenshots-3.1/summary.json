@@ -1,0 +1,2862 @@
+[
+  {
+    "path": "/dashboard",
+    "slug": "dashboard",
+    "auth": true,
+    "width": 1920,
+    "url": "/dashboard",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1517,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "欢迎回来，演示账户"
+      },
+      {
+        "tag": "H2",
+        "text": "知识增长"
+      },
+      {
+        "tag": "H2",
+        "text": "AI 工作状态"
+      },
+      {
+        "tag": "H2",
+        "text": "最近访问"
+      },
+      {
+        "tag": "H2",
+        "text": "智能推荐"
+      },
+      {
+        "tag": "H3",
+        "text": "待确认记忆"
+      },
+      {
+        "tag": "H3",
+        "text": "检索索引"
+      },
+      {
+        "tag": "H3",
+        "text": "最近活动"
+      },
+      {
+        "tag": "H3",
+        "text": "快捷入口"
+      }
+    ],
+    "buttons": 10,
+    "links": 52,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/dashboard",
+    "slug": "dashboard",
+    "auth": true,
+    "width": 1440,
+    "url": "/dashboard",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 1537,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "欢迎回来，演示账户"
+      },
+      {
+        "tag": "H2",
+        "text": "知识增长"
+      },
+      {
+        "tag": "H2",
+        "text": "AI 工作状态"
+      },
+      {
+        "tag": "H2",
+        "text": "最近访问"
+      },
+      {
+        "tag": "H2",
+        "text": "智能推荐"
+      },
+      {
+        "tag": "H3",
+        "text": "待确认记忆"
+      },
+      {
+        "tag": "H3",
+        "text": "检索索引"
+      },
+      {
+        "tag": "H3",
+        "text": "最近活动"
+      },
+      {
+        "tag": "H3",
+        "text": "快捷入口"
+      }
+    ],
+    "buttons": 10,
+    "links": 52,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/dashboard",
+    "slug": "dashboard",
+    "auth": true,
+    "width": 1024,
+    "url": "/dashboard",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 2056,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "欢迎回来，演示账户"
+      },
+      {
+        "tag": "H2",
+        "text": "知识增长"
+      },
+      {
+        "tag": "H2",
+        "text": "AI 工作状态"
+      },
+      {
+        "tag": "H2",
+        "text": "最近访问"
+      },
+      {
+        "tag": "H2",
+        "text": "智能推荐"
+      },
+      {
+        "tag": "H3",
+        "text": "待确认记忆"
+      },
+      {
+        "tag": "H3",
+        "text": "检索索引"
+      },
+      {
+        "tag": "H3",
+        "text": "最近活动"
+      },
+      {
+        "tag": "H3",
+        "text": "快捷入口"
+      }
+    ],
+    "buttons": 10,
+    "links": 52,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/dashboard",
+    "slug": "dashboard",
+    "auth": true,
+    "width": 768,
+    "url": "/dashboard",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 2528,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "欢迎回来，演示账户"
+      },
+      {
+        "tag": "H2",
+        "text": "知识增长"
+      },
+      {
+        "tag": "H2",
+        "text": "AI 工作状态"
+      },
+      {
+        "tag": "H2",
+        "text": "最近访问"
+      },
+      {
+        "tag": "H2",
+        "text": "智能推荐"
+      },
+      {
+        "tag": "H3",
+        "text": "待确认记忆"
+      },
+      {
+        "tag": "H3",
+        "text": "检索索引"
+      },
+      {
+        "tag": "H3",
+        "text": "最近活动"
+      },
+      {
+        "tag": "H3",
+        "text": "快捷入口"
+      }
+    ],
+    "buttons": 10,
+    "links": 52,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/dashboard",
+    "slug": "dashboard",
+    "auth": true,
+    "width": 390,
+    "url": "/dashboard",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 2634,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "欢迎回来，演示账户"
+      },
+      {
+        "tag": "H2",
+        "text": "知识增长"
+      },
+      {
+        "tag": "H2",
+        "text": "AI 工作状态"
+      },
+      {
+        "tag": "H2",
+        "text": "最近访问"
+      },
+      {
+        "tag": "H2",
+        "text": "智能推荐"
+      },
+      {
+        "tag": "H3",
+        "text": "待确认记忆"
+      },
+      {
+        "tag": "H3",
+        "text": "检索索引"
+      },
+      {
+        "tag": "H3",
+        "text": "最近活动"
+      },
+      {
+        "tag": "H3",
+        "text": "快捷入口"
+      }
+    ],
+    "buttons": 10,
+    "links": 52,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/knowledge",
+    "slug": "knowledge",
+    "auth": true,
+    "width": 1920,
+    "url": "/knowledge",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1092,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "知识库"
+      },
+      {
+        "tag": "H2",
+        "text": "附件文本：pptx1797492839707.pptx"
+      },
+      {
+        "tag": "H2",
+        "text": "附件文本：pptx1797436729331.pptx"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797436230306"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797436139418"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797435700342"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797406355986"
+      },
+      {
+        "tag": "H2",
+        "text": "面板调试"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797348279822"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797348253471"
+      },
+      {
+        "tag": "H2",
+        "text": "阅读摘录：深度工作"
+      },
+      {
+        "tag": "H2",
+        "text": "本周复盘：把时间花在可复用的地方"
+      },
+      {
+        "tag": "H2",
+        "text": "产品需求文档模板"
+      }
+    ],
+    "buttons": 53,
+    "links": 42,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/knowledge",
+    "slug": "knowledge",
+    "auth": true,
+    "width": 1440,
+    "url": "/knowledge",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 1092,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "知识库"
+      },
+      {
+        "tag": "H2",
+        "text": "附件文本：pptx1797492839707.pptx"
+      },
+      {
+        "tag": "H2",
+        "text": "附件文本：pptx1797436729331.pptx"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797436230306"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797436139418"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797435700342"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797406355986"
+      },
+      {
+        "tag": "H2",
+        "text": "面板调试"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797348279822"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797348253471"
+      },
+      {
+        "tag": "H2",
+        "text": "阅读摘录：深度工作"
+      },
+      {
+        "tag": "H2",
+        "text": "本周复盘：把时间花在可复用的地方"
+      },
+      {
+        "tag": "H2",
+        "text": "产品需求文档模板"
+      }
+    ],
+    "buttons": 53,
+    "links": 42,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/knowledge",
+    "slug": "knowledge",
+    "auth": true,
+    "width": 1024,
+    "url": "/knowledge",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 1519,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "知识库"
+      },
+      {
+        "tag": "H2",
+        "text": "附件文本：pptx1797492839707.pptx"
+      },
+      {
+        "tag": "H2",
+        "text": "附件文本：pptx1797436729331.pptx"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797436230306"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797436139418"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797435700342"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797406355986"
+      },
+      {
+        "tag": "H2",
+        "text": "面板调试"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797348279822"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797348253471"
+      },
+      {
+        "tag": "H2",
+        "text": "阅读摘录：深度工作"
+      },
+      {
+        "tag": "H2",
+        "text": "本周复盘：把时间花在可复用的地方"
+      },
+      {
+        "tag": "H2",
+        "text": "产品需求文档模板"
+      }
+    ],
+    "buttons": 53,
+    "links": 42,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/knowledge",
+    "slug": "knowledge",
+    "auth": true,
+    "width": 768,
+    "url": "/knowledge",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 1575,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "知识库"
+      },
+      {
+        "tag": "H2",
+        "text": "附件文本：pptx1797492839707.pptx"
+      },
+      {
+        "tag": "H2",
+        "text": "附件文本：pptx1797436729331.pptx"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797436230306"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797436139418"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797435700342"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797406355986"
+      },
+      {
+        "tag": "H2",
+        "text": "面板调试"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797348279822"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797348253471"
+      },
+      {
+        "tag": "H2",
+        "text": "阅读摘录：深度工作"
+      },
+      {
+        "tag": "H2",
+        "text": "本周复盘：把时间花在可复用的地方"
+      },
+      {
+        "tag": "H2",
+        "text": "产品需求文档模板"
+      }
+    ],
+    "buttons": 53,
+    "links": 42,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/knowledge",
+    "slug": "knowledge",
+    "auth": true,
+    "width": 390,
+    "url": "/knowledge",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 2811,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "知识库"
+      },
+      {
+        "tag": "H2",
+        "text": "附件文本：pptx1797492839707.pptx"
+      },
+      {
+        "tag": "H2",
+        "text": "附件文本：pptx1797436729331.pptx"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797436230306"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797436139418"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797435700342"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797406355986"
+      },
+      {
+        "tag": "H2",
+        "text": "面板调试"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797348279822"
+      },
+      {
+        "tag": "H2",
+        "text": "3.0 检索验证 1797348253471"
+      },
+      {
+        "tag": "H2",
+        "text": "阅读摘录：深度工作"
+      },
+      {
+        "tag": "H2",
+        "text": "本周复盘：把时间花在可复用的地方"
+      },
+      {
+        "tag": "H2",
+        "text": "产品需求文档模板"
+      }
+    ],
+    "buttons": 53,
+    "links": 42,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/knowledge/cmxnf91uk003lvpsonvn8pen0",
+    "slug": "knowledge-detail",
+    "auth": true,
+    "width": 1920,
+    "url": "/knowledge/cmxnf91uk003lvpsonvn8pen0",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1080,
+    "main": true,
+    "navs": [
+      "主导航",
+      "",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "AI Agent 架构设计要点"
+      },
+      {
+        "tag": "H1",
+        "text": "AI Agent 架构设计要点"
+      },
+      {
+        "tag": "H2",
+        "text": "三层结构"
+      },
+      {
+        "tag": "H2",
+        "text": "工程约束"
+      },
+      {
+        "tag": "H2",
+        "text": "知识关联（0）"
+      },
+      {
+        "tag": "H3",
+        "text": "属性"
+      },
+      {
+        "tag": "H3",
+        "text": "标签"
+      },
+      {
+        "tag": "H3",
+        "text": "关联知识"
+      },
+      {
+        "tag": "H3",
+        "text": "时间"
+      }
+    ],
+    "buttons": 15,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/knowledge/cmxnf91uk003lvpsonvn8pen0",
+    "slug": "knowledge-detail",
+    "auth": true,
+    "width": 1440,
+    "url": "/knowledge/cmxnf91uk003lvpsonvn8pen0",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 900,
+    "main": true,
+    "navs": [
+      "主导航",
+      "",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "AI Agent 架构设计要点"
+      },
+      {
+        "tag": "H1",
+        "text": "AI Agent 架构设计要点"
+      },
+      {
+        "tag": "H2",
+        "text": "三层结构"
+      },
+      {
+        "tag": "H2",
+        "text": "工程约束"
+      },
+      {
+        "tag": "H2",
+        "text": "知识关联（0）"
+      },
+      {
+        "tag": "H3",
+        "text": "属性"
+      },
+      {
+        "tag": "H3",
+        "text": "标签"
+      },
+      {
+        "tag": "H3",
+        "text": "关联知识"
+      },
+      {
+        "tag": "H3",
+        "text": "时间"
+      }
+    ],
+    "buttons": 15,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/knowledge/cmxnf91uk003lvpsonvn8pen0",
+    "slug": "knowledge-detail",
+    "auth": true,
+    "width": 1024,
+    "url": "/knowledge/cmxnf91uk003lvpsonvn8pen0",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 845,
+    "main": true,
+    "navs": [
+      "主导航",
+      "",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "AI Agent 架构设计要点"
+      },
+      {
+        "tag": "H1",
+        "text": "AI Agent 架构设计要点"
+      },
+      {
+        "tag": "H2",
+        "text": "三层结构"
+      },
+      {
+        "tag": "H2",
+        "text": "工程约束"
+      },
+      {
+        "tag": "H2",
+        "text": "知识关联（0）"
+      },
+      {
+        "tag": "H3",
+        "text": "属性"
+      },
+      {
+        "tag": "H3",
+        "text": "标签"
+      },
+      {
+        "tag": "H3",
+        "text": "关联知识"
+      },
+      {
+        "tag": "H3",
+        "text": "时间"
+      }
+    ],
+    "buttons": 15,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/knowledge/cmxnf91uk003lvpsonvn8pen0",
+    "slug": "knowledge-detail",
+    "auth": true,
+    "width": 768,
+    "url": "/knowledge/cmxnf91uk003lvpsonvn8pen0",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 1024,
+    "main": true,
+    "navs": [
+      "主导航",
+      "",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "AI Agent 架构设计要点"
+      },
+      {
+        "tag": "H1",
+        "text": "AI Agent 架构设计要点"
+      },
+      {
+        "tag": "H2",
+        "text": "三层结构"
+      },
+      {
+        "tag": "H2",
+        "text": "工程约束"
+      },
+      {
+        "tag": "H2",
+        "text": "知识关联（0）"
+      },
+      {
+        "tag": "H3",
+        "text": "属性"
+      },
+      {
+        "tag": "H3",
+        "text": "标签"
+      },
+      {
+        "tag": "H3",
+        "text": "关联知识"
+      },
+      {
+        "tag": "H3",
+        "text": "时间"
+      }
+    ],
+    "buttons": 15,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/knowledge/cmxnf91uk003lvpsonvn8pen0",
+    "slug": "knowledge-detail",
+    "auth": true,
+    "width": 390,
+    "url": "/knowledge/cmxnf91uk003lvpsonvn8pen0",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 1073,
+    "main": true,
+    "navs": [
+      "主导航",
+      "",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "AI Agent 架构设计要点"
+      },
+      {
+        "tag": "H1",
+        "text": "AI Agent 架构设计要点"
+      },
+      {
+        "tag": "H2",
+        "text": "三层结构"
+      },
+      {
+        "tag": "H2",
+        "text": "工程约束"
+      },
+      {
+        "tag": "H2",
+        "text": "知识关联（0）"
+      },
+      {
+        "tag": "H3",
+        "text": "属性"
+      },
+      {
+        "tag": "H3",
+        "text": "标签"
+      },
+      {
+        "tag": "H3",
+        "text": "关联知识"
+      },
+      {
+        "tag": "H3",
+        "text": "时间"
+      }
+    ],
+    "buttons": 15,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/ai",
+    "slug": "ai",
+    "auth": true,
+    "width": 1920,
+    "url": "/ai",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 2475,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "AI 知识引擎"
+      },
+      {
+        "tag": "H2",
+        "text": "结论"
+      },
+      {
+        "tag": "H2",
+        "text": "非流式"
+      }
+    ],
+    "buttons": 65,
+    "links": 22,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/ai",
+    "slug": "ai",
+    "auth": true,
+    "width": 1440,
+    "url": "/ai",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 2475,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "AI 知识引擎"
+      },
+      {
+        "tag": "H2",
+        "text": "结论"
+      },
+      {
+        "tag": "H2",
+        "text": "非流式"
+      }
+    ],
+    "buttons": 65,
+    "links": 22,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/ai",
+    "slug": "ai",
+    "auth": true,
+    "width": 1024,
+    "url": "/ai",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 2475,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "AI 知识引擎"
+      },
+      {
+        "tag": "H2",
+        "text": "结论"
+      },
+      {
+        "tag": "H2",
+        "text": "非流式"
+      }
+    ],
+    "buttons": 65,
+    "links": 22,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/ai",
+    "slug": "ai",
+    "auth": true,
+    "width": 768,
+    "url": "/ai",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 1110,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "AI 知识引擎"
+      },
+      {
+        "tag": "H2",
+        "text": "结论"
+      },
+      {
+        "tag": "H2",
+        "text": "非流式"
+      }
+    ],
+    "buttons": 65,
+    "links": 22,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/ai",
+    "slug": "ai",
+    "auth": true,
+    "width": 390,
+    "url": "/ai",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 1208,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "AI 知识引擎"
+      },
+      {
+        "tag": "H2",
+        "text": "结论"
+      },
+      {
+        "tag": "H2",
+        "text": "非流式"
+      }
+    ],
+    "buttons": 65,
+    "links": 22,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/ai/models",
+    "slug": "ai-models",
+    "auth": true,
+    "width": 1920,
+    "url": "/ai/models",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1080,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "检索索引（Embedding）"
+      },
+      {
+        "tag": "H1",
+        "text": "模型管理"
+      },
+      {
+        "tag": "H2",
+        "text": "CSRF 验证模型 1797409700593"
+      },
+      {
+        "tag": "H2",
+        "text": "DeepSeek Chat（真实闭环验证）"
+      }
+    ],
+    "buttons": 26,
+    "links": 19,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/ai/models",
+    "slug": "ai-models",
+    "auth": true,
+    "width": 1440,
+    "url": "/ai/models",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 900,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "检索索引（Embedding）"
+      },
+      {
+        "tag": "H1",
+        "text": "模型管理"
+      },
+      {
+        "tag": "H2",
+        "text": "CSRF 验证模型 1797409700593"
+      },
+      {
+        "tag": "H2",
+        "text": "DeepSeek Chat（真实闭环验证）"
+      }
+    ],
+    "buttons": 26,
+    "links": 19,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/ai/models",
+    "slug": "ai-models",
+    "auth": true,
+    "width": 1024,
+    "url": "/ai/models",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 888,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "检索索引（Embedding）"
+      },
+      {
+        "tag": "H1",
+        "text": "模型管理"
+      },
+      {
+        "tag": "H2",
+        "text": "CSRF 验证模型 1797409700593"
+      },
+      {
+        "tag": "H2",
+        "text": "DeepSeek Chat（真实闭环验证）"
+      }
+    ],
+    "buttons": 26,
+    "links": 19,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/ai/models",
+    "slug": "ai-models",
+    "auth": true,
+    "width": 768,
+    "url": "/ai/models",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 1060,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "检索索引（Embedding）"
+      },
+      {
+        "tag": "H1",
+        "text": "模型管理"
+      },
+      {
+        "tag": "H2",
+        "text": "CSRF 验证模型 1797409700593"
+      },
+      {
+        "tag": "H2",
+        "text": "DeepSeek Chat（真实闭环验证）"
+      }
+    ],
+    "buttons": 26,
+    "links": 19,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/ai/models",
+    "slug": "ai-models",
+    "auth": true,
+    "width": 390,
+    "url": "/ai/models",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 1580,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H2",
+        "text": "检索索引（Embedding）"
+      },
+      {
+        "tag": "H1",
+        "text": "模型管理"
+      },
+      {
+        "tag": "H2",
+        "text": "CSRF 验证模型 1797409700593"
+      },
+      {
+        "tag": "H2",
+        "text": "DeepSeek Chat（真实闭环验证）"
+      }
+    ],
+    "buttons": 26,
+    "links": 19,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/graph",
+    "slug": "graph",
+    "auth": true,
+    "width": 1920,
+    "url": "/graph",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1080,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "知识图谱"
+      }
+    ],
+    "buttons": 20,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/graph",
+    "slug": "graph",
+    "auth": true,
+    "width": 1440,
+    "url": "/graph",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 900,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "知识图谱"
+      }
+    ],
+    "buttons": 20,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/graph",
+    "slug": "graph",
+    "auth": true,
+    "width": 1024,
+    "url": "/graph",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 1490,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "知识图谱"
+      }
+    ],
+    "buttons": 20,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/graph",
+    "slug": "graph",
+    "auth": true,
+    "width": 768,
+    "url": "/graph",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 1546,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "知识图谱"
+      }
+    ],
+    "buttons": 20,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/graph",
+    "slug": "graph",
+    "auth": true,
+    "width": 390,
+    "url": "/graph",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 1517,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "知识图谱"
+      }
+    ],
+    "buttons": 20,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/memories",
+    "slug": "memories",
+    "auth": true,
+    "width": 1920,
+    "url": "/memories",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1080,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "记忆中心"
+      },
+      {
+        "tag": "H2",
+        "text": "写作偏好"
+      },
+      {
+        "tag": "H2",
+        "text": "项目背景：个人知识管家"
+      },
+      {
+        "tag": "H2",
+        "text": "工作节奏"
+      }
+    ],
+    "buttons": 30,
+    "links": 18,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/memories",
+    "slug": "memories",
+    "auth": true,
+    "width": 1440,
+    "url": "/memories",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 900,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "记忆中心"
+      },
+      {
+        "tag": "H2",
+        "text": "写作偏好"
+      },
+      {
+        "tag": "H2",
+        "text": "项目背景：个人知识管家"
+      },
+      {
+        "tag": "H2",
+        "text": "工作节奏"
+      }
+    ],
+    "buttons": 30,
+    "links": 18,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/memories",
+    "slug": "memories",
+    "auth": true,
+    "width": 1024,
+    "url": "/memories",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 938,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "记忆中心"
+      },
+      {
+        "tag": "H2",
+        "text": "写作偏好"
+      },
+      {
+        "tag": "H2",
+        "text": "项目背景：个人知识管家"
+      },
+      {
+        "tag": "H2",
+        "text": "工作节奏"
+      }
+    ],
+    "buttons": 30,
+    "links": 18,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/memories",
+    "slug": "memories",
+    "auth": true,
+    "width": 768,
+    "url": "/memories",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 1230,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "记忆中心"
+      },
+      {
+        "tag": "H2",
+        "text": "写作偏好"
+      },
+      {
+        "tag": "H2",
+        "text": "项目背景：个人知识管家"
+      },
+      {
+        "tag": "H2",
+        "text": "工作节奏"
+      }
+    ],
+    "buttons": 30,
+    "links": 18,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/memories",
+    "slug": "memories",
+    "auth": true,
+    "width": 390,
+    "url": "/memories",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 1648,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "记忆中心"
+      },
+      {
+        "tag": "H2",
+        "text": "写作偏好"
+      },
+      {
+        "tag": "H2",
+        "text": "项目背景：个人知识管家"
+      },
+      {
+        "tag": "H2",
+        "text": "工作节奏"
+      }
+    ],
+    "buttons": 30,
+    "links": 18,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/links",
+    "slug": "links",
+    "auth": true,
+    "width": 1920,
+    "url": "/links",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1080,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "链接收集"
+      }
+    ],
+    "buttons": 22,
+    "links": 24,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/links",
+    "slug": "links",
+    "auth": true,
+    "width": 1440,
+    "url": "/links",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 900,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "链接收集"
+      }
+    ],
+    "buttons": 22,
+    "links": 24,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/links",
+    "slug": "links",
+    "auth": true,
+    "width": 1024,
+    "url": "/links",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 768,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "链接收集"
+      }
+    ],
+    "buttons": 22,
+    "links": 24,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/links",
+    "slug": "links",
+    "auth": true,
+    "width": 768,
+    "url": "/links",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 1024,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "链接收集"
+      }
+    ],
+    "buttons": 22,
+    "links": 24,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/links",
+    "slug": "links",
+    "auth": true,
+    "width": 390,
+    "url": "/links",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 844,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "链接收集"
+      }
+    ],
+    "buttons": 22,
+    "links": 24,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/taxonomy",
+    "slug": "taxonomy",
+    "auth": true,
+    "width": 1920,
+    "url": "/taxonomy",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1080,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "分类与标签"
+      },
+      {
+        "tag": "H2",
+        "text": "分类"
+      },
+      {
+        "tag": "H2",
+        "text": "标签"
+      }
+    ],
+    "buttons": 29,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/taxonomy",
+    "slug": "taxonomy",
+    "auth": true,
+    "width": 1440,
+    "url": "/taxonomy",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 900,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "分类与标签"
+      },
+      {
+        "tag": "H2",
+        "text": "分类"
+      },
+      {
+        "tag": "H2",
+        "text": "标签"
+      }
+    ],
+    "buttons": 29,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/taxonomy",
+    "slug": "taxonomy",
+    "auth": true,
+    "width": 1024,
+    "url": "/taxonomy",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 768,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "分类与标签"
+      },
+      {
+        "tag": "H2",
+        "text": "分类"
+      },
+      {
+        "tag": "H2",
+        "text": "标签"
+      }
+    ],
+    "buttons": 29,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/taxonomy",
+    "slug": "taxonomy",
+    "auth": true,
+    "width": 768,
+    "url": "/taxonomy",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 1024,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "分类与标签"
+      },
+      {
+        "tag": "H2",
+        "text": "分类"
+      },
+      {
+        "tag": "H2",
+        "text": "标签"
+      }
+    ],
+    "buttons": 29,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/taxonomy",
+    "slug": "taxonomy",
+    "auth": true,
+    "width": 390,
+    "url": "/taxonomy",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 844,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "分类与标签"
+      },
+      {
+        "tag": "H2",
+        "text": "分类"
+      },
+      {
+        "tag": "H2",
+        "text": "标签"
+      }
+    ],
+    "buttons": 29,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/audit",
+    "slug": "audit",
+    "auth": true,
+    "width": 1920,
+    "url": "/audit",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1410,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "审计中心"
+      }
+    ],
+    "buttons": 9,
+    "links": 32,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/audit",
+    "slug": "audit",
+    "auth": true,
+    "width": 1440,
+    "url": "/audit",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 1410,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "审计中心"
+      }
+    ],
+    "buttons": 9,
+    "links": 32,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/audit",
+    "slug": "audit",
+    "auth": true,
+    "width": 1024,
+    "url": "/audit",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 1442,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "审计中心"
+      }
+    ],
+    "buttons": 9,
+    "links": 32,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/audit",
+    "slug": "audit",
+    "auth": true,
+    "width": 768,
+    "url": "/audit",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 1605,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "审计中心"
+      }
+    ],
+    "buttons": 9,
+    "links": 32,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/audit",
+    "slug": "audit",
+    "auth": true,
+    "width": 390,
+    "url": "/audit",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 2844,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "审计中心"
+      }
+    ],
+    "buttons": 9,
+    "links": 32,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/settings",
+    "slug": "settings",
+    "auth": true,
+    "width": 1920,
+    "url": "/settings",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1424,
+    "main": true,
+    "navs": [
+      "主导航",
+      "设置分区导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "设置"
+      },
+      {
+        "tag": "H2",
+        "text": "个人资料"
+      },
+      {
+        "tag": "H2",
+        "text": "修改密码"
+      },
+      {
+        "tag": "H2",
+        "text": "外观与偏好"
+      },
+      {
+        "tag": "H2",
+        "text": "Bunny 桌宠"
+      },
+      {
+        "tag": "H2",
+        "text": "数据导入与导出"
+      },
+      {
+        "tag": "H2",
+        "text": "备份与恢复"
+      }
+    ],
+    "buttons": 25,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/settings",
+    "slug": "settings",
+    "auth": true,
+    "width": 1440,
+    "url": "/settings",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 1424,
+    "main": true,
+    "navs": [
+      "主导航",
+      "设置分区导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "设置"
+      },
+      {
+        "tag": "H2",
+        "text": "个人资料"
+      },
+      {
+        "tag": "H2",
+        "text": "修改密码"
+      },
+      {
+        "tag": "H2",
+        "text": "外观与偏好"
+      },
+      {
+        "tag": "H2",
+        "text": "Bunny 桌宠"
+      },
+      {
+        "tag": "H2",
+        "text": "数据导入与导出"
+      },
+      {
+        "tag": "H2",
+        "text": "备份与恢复"
+      }
+    ],
+    "buttons": 25,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/settings",
+    "slug": "settings",
+    "auth": true,
+    "width": 1024,
+    "url": "/settings",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 2014,
+    "main": true,
+    "navs": [
+      "主导航",
+      "设置分区导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "设置"
+      },
+      {
+        "tag": "H2",
+        "text": "个人资料"
+      },
+      {
+        "tag": "H2",
+        "text": "修改密码"
+      },
+      {
+        "tag": "H2",
+        "text": "外观与偏好"
+      },
+      {
+        "tag": "H2",
+        "text": "Bunny 桌宠"
+      },
+      {
+        "tag": "H2",
+        "text": "数据导入与导出"
+      },
+      {
+        "tag": "H2",
+        "text": "备份与恢复"
+      }
+    ],
+    "buttons": 25,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/settings",
+    "slug": "settings",
+    "auth": true,
+    "width": 768,
+    "url": "/settings",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 2101,
+    "main": true,
+    "navs": [
+      "主导航",
+      "设置分区导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "设置"
+      },
+      {
+        "tag": "H2",
+        "text": "个人资料"
+      },
+      {
+        "tag": "H2",
+        "text": "修改密码"
+      },
+      {
+        "tag": "H2",
+        "text": "外观与偏好"
+      },
+      {
+        "tag": "H2",
+        "text": "Bunny 桌宠"
+      },
+      {
+        "tag": "H2",
+        "text": "数据导入与导出"
+      },
+      {
+        "tag": "H2",
+        "text": "备份与恢复"
+      }
+    ],
+    "buttons": 25,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/settings",
+    "slug": "settings",
+    "auth": true,
+    "width": 390,
+    "url": "/settings",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 2404,
+    "main": true,
+    "navs": [
+      "主导航",
+      "设置分区导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "设置"
+      },
+      {
+        "tag": "H2",
+        "text": "个人资料"
+      },
+      {
+        "tag": "H2",
+        "text": "修改密码"
+      },
+      {
+        "tag": "H2",
+        "text": "外观与偏好"
+      },
+      {
+        "tag": "H2",
+        "text": "Bunny 桌宠"
+      },
+      {
+        "tag": "H2",
+        "text": "数据导入与导出"
+      },
+      {
+        "tag": "H2",
+        "text": "备份与恢复"
+      }
+    ],
+    "buttons": 25,
+    "links": 27,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/login",
+    "slug": "login",
+    "auth": false,
+    "width": 1920,
+    "url": "/login",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1080,
+    "main": true,
+    "navs": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "让信息变成知识让知识成为你的长期资产"
+      },
+      {
+        "tag": "H2",
+        "text": "登录知识管家"
+      }
+    ],
+    "buttons": 2,
+    "links": 1,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/login",
+    "slug": "login",
+    "auth": false,
+    "width": 1440,
+    "url": "/login",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 900,
+    "main": true,
+    "navs": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "让信息变成知识让知识成为你的长期资产"
+      },
+      {
+        "tag": "H2",
+        "text": "登录知识管家"
+      }
+    ],
+    "buttons": 2,
+    "links": 1,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/login",
+    "slug": "login",
+    "auth": false,
+    "width": 1024,
+    "url": "/login",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 768,
+    "main": true,
+    "navs": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "让信息变成知识让知识成为你的长期资产"
+      },
+      {
+        "tag": "H2",
+        "text": "登录知识管家"
+      }
+    ],
+    "buttons": 2,
+    "links": 1,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/login",
+    "slug": "login",
+    "auth": false,
+    "width": 768,
+    "url": "/login",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 1024,
+    "main": true,
+    "navs": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "让信息变成知识让知识成为你的长期资产"
+      },
+      {
+        "tag": "H2",
+        "text": "登录知识管家"
+      }
+    ],
+    "buttons": 2,
+    "links": 1,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/login",
+    "slug": "login",
+    "auth": false,
+    "width": 390,
+    "url": "/login",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 844,
+    "main": true,
+    "navs": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "让信息变成知识让知识成为你的长期资产"
+      },
+      {
+        "tag": "H2",
+        "text": "登录知识管家"
+      }
+    ],
+    "buttons": 2,
+    "links": 1,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/register",
+    "slug": "register",
+    "auth": false,
+    "width": 1920,
+    "url": "/register",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1080,
+    "main": true,
+    "navs": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "创建你的知识管家"
+      }
+    ],
+    "buttons": 2,
+    "links": 1,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/register",
+    "slug": "register",
+    "auth": false,
+    "width": 1440,
+    "url": "/register",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 900,
+    "main": true,
+    "navs": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "创建你的知识管家"
+      }
+    ],
+    "buttons": 2,
+    "links": 1,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/register",
+    "slug": "register",
+    "auth": false,
+    "width": 1024,
+    "url": "/register",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 768,
+    "main": true,
+    "navs": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "创建你的知识管家"
+      }
+    ],
+    "buttons": 2,
+    "links": 1,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/register",
+    "slug": "register",
+    "auth": false,
+    "width": 768,
+    "url": "/register",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 1024,
+    "main": true,
+    "navs": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "创建你的知识管家"
+      }
+    ],
+    "buttons": 2,
+    "links": 1,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/register",
+    "slug": "register",
+    "auth": false,
+    "width": 390,
+    "url": "/register",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 844,
+    "main": true,
+    "navs": [],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "创建你的知识管家"
+      }
+    ],
+    "buttons": 2,
+    "links": 1,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/",
+    "slug": "root",
+    "auth": true,
+    "width": 1920,
+    "url": "/dashboard",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1920,
+    "innerWidth": 1920,
+    "scrollHeight": 1517,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "欢迎回来，演示账户"
+      },
+      {
+        "tag": "H2",
+        "text": "知识增长"
+      },
+      {
+        "tag": "H2",
+        "text": "AI 工作状态"
+      },
+      {
+        "tag": "H2",
+        "text": "最近访问"
+      },
+      {
+        "tag": "H2",
+        "text": "智能推荐"
+      },
+      {
+        "tag": "H3",
+        "text": "待确认记忆"
+      },
+      {
+        "tag": "H3",
+        "text": "检索索引"
+      },
+      {
+        "tag": "H3",
+        "text": "最近活动"
+      },
+      {
+        "tag": "H3",
+        "text": "快捷入口"
+      }
+    ],
+    "buttons": 10,
+    "links": 52,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/",
+    "slug": "root",
+    "auth": true,
+    "width": 1440,
+    "url": "/dashboard",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "scrollHeight": 1537,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "欢迎回来，演示账户"
+      },
+      {
+        "tag": "H2",
+        "text": "知识增长"
+      },
+      {
+        "tag": "H2",
+        "text": "AI 工作状态"
+      },
+      {
+        "tag": "H2",
+        "text": "最近访问"
+      },
+      {
+        "tag": "H2",
+        "text": "智能推荐"
+      },
+      {
+        "tag": "H3",
+        "text": "待确认记忆"
+      },
+      {
+        "tag": "H3",
+        "text": "检索索引"
+      },
+      {
+        "tag": "H3",
+        "text": "最近活动"
+      },
+      {
+        "tag": "H3",
+        "text": "快捷入口"
+      }
+    ],
+    "buttons": 10,
+    "links": 52,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/",
+    "slug": "root",
+    "auth": true,
+    "width": 1024,
+    "url": "/dashboard",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 1024,
+    "innerWidth": 1024,
+    "scrollHeight": 2056,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "欢迎回来，演示账户"
+      },
+      {
+        "tag": "H2",
+        "text": "知识增长"
+      },
+      {
+        "tag": "H2",
+        "text": "AI 工作状态"
+      },
+      {
+        "tag": "H2",
+        "text": "最近访问"
+      },
+      {
+        "tag": "H2",
+        "text": "智能推荐"
+      },
+      {
+        "tag": "H3",
+        "text": "待确认记忆"
+      },
+      {
+        "tag": "H3",
+        "text": "检索索引"
+      },
+      {
+        "tag": "H3",
+        "text": "最近活动"
+      },
+      {
+        "tag": "H3",
+        "text": "快捷入口"
+      }
+    ],
+    "buttons": 10,
+    "links": 52,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/",
+    "slug": "root",
+    "auth": true,
+    "width": 768,
+    "url": "/dashboard",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "scrollHeight": 2528,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "欢迎回来，演示账户"
+      },
+      {
+        "tag": "H2",
+        "text": "知识增长"
+      },
+      {
+        "tag": "H2",
+        "text": "AI 工作状态"
+      },
+      {
+        "tag": "H2",
+        "text": "最近访问"
+      },
+      {
+        "tag": "H2",
+        "text": "智能推荐"
+      },
+      {
+        "tag": "H3",
+        "text": "待确认记忆"
+      },
+      {
+        "tag": "H3",
+        "text": "检索索引"
+      },
+      {
+        "tag": "H3",
+        "text": "最近活动"
+      },
+      {
+        "tag": "H3",
+        "text": "快捷入口"
+      }
+    ],
+    "buttons": 10,
+    "links": 52,
+    "overflow": false,
+    "status": "ok"
+  },
+  {
+    "path": "/",
+    "slug": "root",
+    "auth": true,
+    "width": 390,
+    "url": "/dashboard",
+    "title": "知识管家 · Knowledge Guardian",
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "scrollHeight": 2634,
+    "main": true,
+    "navs": [
+      "主导航",
+      "移动端底部导航"
+    ],
+    "headings": [
+      {
+        "tag": "H1",
+        "text": "欢迎回来，演示账户"
+      },
+      {
+        "tag": "H2",
+        "text": "知识增长"
+      },
+      {
+        "tag": "H2",
+        "text": "AI 工作状态"
+      },
+      {
+        "tag": "H2",
+        "text": "最近访问"
+      },
+      {
+        "tag": "H2",
+        "text": "智能推荐"
+      },
+      {
+        "tag": "H3",
+        "text": "待确认记忆"
+      },
+      {
+        "tag": "H3",
+        "text": "检索索引"
+      },
+      {
+        "tag": "H3",
+        "text": "最近活动"
+      },
+      {
+        "tag": "H3",
+        "text": "快捷入口"
+      }
+    ],
+    "buttons": 10,
+    "links": 52,
+    "overflow": false,
+    "status": "ok"
+  }
+]

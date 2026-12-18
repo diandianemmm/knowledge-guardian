@@ -1,0 +1,21 @@
+{
+  "url": "/login",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 1920,
+  "innerWidth": 1920,
+  "scrollHeight": 1080,
+  "main": true,
+  "navs": [],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "让信息变成知识让知识成为你的长期资产"
+    },
+    {
+      "tag": "H2",
+      "text": "登录知识管家"
+    }
+  ],
+  "buttons": 2,
+  "links": 1
+}

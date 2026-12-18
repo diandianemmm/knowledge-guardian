@@ -1,0 +1,20 @@
+{
+  "url": "/audit",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 768,
+  "innerWidth": 768,
+  "scrollHeight": 1605,
+  "main": true,
+  "navs": [
+    "主导航",
+    "移动端底部导航"
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "审计中心"
+    }
+  ],
+  "buttons": 9,
+  "links": 32
+}

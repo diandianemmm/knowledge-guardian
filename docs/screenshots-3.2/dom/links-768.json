@@ -1,0 +1,20 @@
+{
+  "url": "/links",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 768,
+  "innerWidth": 768,
+  "scrollHeight": 1024,
+  "main": true,
+  "navs": [
+    "主导航",
+    "移动端底部导航"
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "链接收集"
+    }
+  ],
+  "buttons": 23,
+  "links": 24
+}

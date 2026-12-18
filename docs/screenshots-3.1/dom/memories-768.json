@@ -1,0 +1,32 @@
+{
+  "url": "/memories",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 768,
+  "innerWidth": 768,
+  "scrollHeight": 1230,
+  "main": true,
+  "navs": [
+    "主导航",
+    "移动端底部导航"
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "记忆中心"
+    },
+    {
+      "tag": "H2",
+      "text": "写作偏好"
+    },
+    {
+      "tag": "H2",
+      "text": "项目背景：个人知识管家"
+    },
+    {
+      "tag": "H2",
+      "text": "工作节奏"
+    }
+  ],
+  "buttons": 30,
+  "links": 18
+}

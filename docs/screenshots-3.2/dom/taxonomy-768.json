@@ -1,0 +1,28 @@
+{
+  "url": "/taxonomy",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 768,
+  "innerWidth": 768,
+  "scrollHeight": 1024,
+  "main": true,
+  "navs": [
+    "主导航",
+    "移动端底部导航"
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "分类与标签"
+    },
+    {
+      "tag": "H2",
+      "text": "分类"
+    },
+    {
+      "tag": "H2",
+      "text": "标签"
+    }
+  ],
+  "buttons": 30,
+  "links": 27
+}

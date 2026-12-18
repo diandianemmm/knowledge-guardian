@@ -1,0 +1,17 @@
+{
+  "url": "/register",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 1024,
+  "innerWidth": 1024,
+  "scrollHeight": 768,
+  "main": true,
+  "navs": [],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "创建你的知识管家"
+    }
+  ],
+  "buttons": 2,
+  "links": 1
+}

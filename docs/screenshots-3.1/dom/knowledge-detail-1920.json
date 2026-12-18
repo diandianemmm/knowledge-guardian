@@ -1,0 +1,53 @@
+{
+  "url": "/knowledge/cmxnf91uk003lvpsonvn8pen0",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 1920,
+  "innerWidth": 1920,
+  "scrollHeight": 1080,
+  "main": true,
+  "navs": [
+    "主导航",
+    "",
+    "移动端底部导航"
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "AI Agent 架构设计要点"
+    },
+    {
+      "tag": "H1",
+      "text": "AI Agent 架构设计要点"
+    },
+    {
+      "tag": "H2",
+      "text": "三层结构"
+    },
+    {
+      "tag": "H2",
+      "text": "工程约束"
+    },
+    {
+      "tag": "H2",
+      "text": "知识关联（0）"
+    },
+    {
+      "tag": "H3",
+      "text": "属性"
+    },
+    {
+      "tag": "H3",
+      "text": "标签"
+    },
+    {
+      "tag": "H3",
+      "text": "关联知识"
+    },
+    {
+      "tag": "H3",
+      "text": "时间"
+    }
+  ],
+  "buttons": 15,
+  "links": 27
+}

@@ -1,0 +1,77 @@
+/* 3.2.1 · 官网局部样式（只作用于 /site，不影响应用内页面） */
+
+.site-root {
+  /* 站点容器：与页面 4px 基线对齐，避免段落与卡片在不同断点下错位 */
+  --site-gutter: 16px;
+}
+
+.site-root a {
+  text-underline-offset: 3px;
+}
+
+.site-root code {
+  padding: 1px 5px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--surface-3);
+  color: var(--text-1);
+  font-size: 0.92em;
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+}
+
+/* 卡片：仅在此页面用 data-card 标记，悬停只改边框与 1px 位移，不做发光/渐变 */
+.site-root [data-card] {
+  transition: border-color 160ms ease, transform 160ms ease, background-color 160ms ease;
+}
+
+.site-root [data-card]:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+/* FAQ：去掉浏览器默认三角，保留可键盘聚焦的 summary */
+.site-root details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.site-root details > summary {
+  outline-offset: 4px;
+}
+
+.site-root details[open] > summary {
+  color: var(--text-1);
+}
+
+.site-root details[open] {
+  background: var(--surface-2);
+}
+
+/* 截图：统一描边与裁切，避免不同图源尺寸造成高度跳动 */
+.site-root figure img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+}
+/* 长变量名/无空格串（如 NEXT_PUBLIC_GITHUB_REPO_URL）在窄屏必须可断行，
+   否则会把 768 视口撑出横向溢出（实测 43px）。只在站点作用域内生效。 */
+.site-root p,
+.site-root span,
+.site-root li {
+  overflow-wrap: anywhere;
+}
+
+/* 正文链接：站点暗底上 --accent(#5b5ee0) 对比仅 3.86:1，改用更亮的 --site-link，
+   并始终保留下划线，满足 4.5:1 与 axe link-in-text-block（不能只靠颜色区分）。 */
+.site-root {
+  --site-link: #8ea2ff;
+}
+
+.site-root a.site-link {
+  color: var(--site-link);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.site-root a.site-link:hover {
+  color: #a9b8ff;
+}

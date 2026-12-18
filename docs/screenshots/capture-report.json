@@ -1,0 +1,152 @@
+{
+  "capturedAt": "2026-12-16T07:33:56.394Z",
+  "desktop": [
+    {
+      "name": "desktop-dashboard",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\desktop-dashboard.png"
+    },
+    {
+      "name": "desktop-knowledge",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\desktop-knowledge.png"
+    },
+    {
+      "name": "desktop-links",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\desktop-links.png"
+    },
+    {
+      "name": "desktop-memories",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\desktop-memories.png"
+    },
+    {
+      "name": "desktop-taxonomy",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\desktop-taxonomy.png"
+    },
+    {
+      "name": "desktop-ai",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\desktop-ai.png"
+    },
+    {
+      "name": "desktop-ai-models",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\desktop-ai-models.png"
+    },
+    {
+      "name": "desktop-graph",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\desktop-graph.png"
+    },
+    {
+      "name": "desktop-audit",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\desktop-audit.png"
+    },
+    {
+      "name": "desktop-settings",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\desktop-settings.png"
+    }
+  ],
+  "mobile": [
+    {
+      "name": "mobile-dashboard",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\mobile-dashboard.png"
+    },
+    {
+      "name": "mobile-knowledge",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\mobile-knowledge.png"
+    },
+    {
+      "name": "mobile-links",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\mobile-links.png"
+    },
+    {
+      "name": "mobile-memories",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\mobile-memories.png"
+    },
+    {
+      "name": "mobile-ai",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\mobile-ai.png"
+    },
+    {
+      "name": "mobile-ai-models",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\mobile-ai-models.png"
+    },
+    {
+      "name": "mobile-graph",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\mobile-graph.png"
+    },
+    {
+      "name": "mobile-settings",
+      "status": 200,
+      "overflow": false,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "file": "C:\\Users\\a6666\\Desktop\\终极羡慕哦\\knowledge-guardian\\docs\\screenshots\\mobile-settings.png"
+    }
+  ],
+  "overflowCount": 0
+}

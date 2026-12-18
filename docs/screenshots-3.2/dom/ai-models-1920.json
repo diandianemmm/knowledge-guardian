@@ -1,0 +1,36 @@
+{
+  "url": "/ai/models",
+  "title": "知识管家 · Knowledge Guardian",
+  "scrollWidth": 1920,
+  "innerWidth": 1920,
+  "scrollHeight": 1080,
+  "main": true,
+  "navs": [
+    "主导航",
+    "移动端底部导航"
+  ],
+  "headings": [
+    {
+      "tag": "H2",
+      "text": "检索索引（Embedding）"
+    },
+    {
+      "tag": "H1",
+      "text": "模型管理"
+    },
+    {
+      "tag": "H2",
+      "text": "P7临时模型-1797500340846"
+    },
+    {
+      "tag": "H2",
+      "text": "CSRF 验证模型 1797409700593"
+    },
+    {
+      "tag": "H2",
+      "text": "DeepSeek Chat（真实闭环验证）"
+    }
+  ],
+  "buttons": 34,
+  "links": 19
+}
